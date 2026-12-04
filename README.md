@@ -224,6 +224,9 @@ The CN-CNT protocol itself is not published by Panasonic; what HeishaMon discove
     ### **WORK IN PROGRESS**
 -->
 
+### **WORK IN PROGRESS**
+* (@GermanBluefox) The used serial port is reported to js-controller 8, which warns when a port is used twice
+
 ### 0.0.14 (2026-06-29)
 * (Tobias Hanss) Corrected the maintainer email address in the package metadata (`package.json`, `io-package.json`)
 * (Tobias Hanss) `extraPollEnabled` now defaults to **off** (opt-in) — the K/L-series extra data block is only polled when explicitly enabled, so a fresh install never polls datapoints that H/J pumps cannot provide. Existing instances keep their current setting

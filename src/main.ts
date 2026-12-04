@@ -29,6 +29,7 @@ import {
   type LogLevel,
   type Logger,
 } from './transport.js';
+import { registerUsedResource } from './used-resources.js';
 import { WireQueue, WireQueueFullError } from './wire-queue.js';
 
 /**
@@ -215,6 +216,7 @@ class HeishamonAdapter extends AdapterBase {
     }
 
     this.transport = transport;
+    void registerUsedResource(this, 'serialPort', { port: cfg.device, baudRate: cfg.baudRate });
     await this.setStateAsync('info.connection', { val: true, ack: true });
 
     // The wire queue serialises *all* writes — polls and set-commands —
