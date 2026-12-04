@@ -133,6 +133,7 @@
     "readme": "https://github.com/TobiasHanss/ioBroker.heishamon/blob/main/README.md",
     "type": "climate-control",
     "mode": "daemon",
+    "declareUsedResources": true,
     "tier": 3,
     "loglevel": "info",
     "messagebox": false,
