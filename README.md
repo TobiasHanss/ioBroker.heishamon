@@ -284,7 +284,7 @@ The CN-CNT protocol itself is not published by Panasonic; what HeishaMon discove
 
 MIT License
 
-Copyright (c) 2026 Tobias Hanss <t.dev@familie-hanss.de>
+Copyright (c) 2026-2027 Tobias Hanss <t.dev@familie-hanss.de>
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal
